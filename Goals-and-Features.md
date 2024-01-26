@@ -1,4 +1,4 @@
-Social-Circle
+#Social-Circle
 Concept: Players in a circle (minimum 4 players), can only see player across from them. In=game VOIP, can hear the players to the left and right. Vote on who the monster is.
 
 Major features required:
