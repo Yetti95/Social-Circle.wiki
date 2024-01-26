@@ -9,6 +9,9 @@ VOIP
 Multiplayer (servers, etc.)
 Visual Assets a. Player models b. Monster models c. Buttons
 Sounds a. Voting sounds i. Candles ii. Buttons iii. Other voting ideas b. Monster sounds c. Ejection sounds
+Main Menu
+Pause Menu
+
 Stretch Goals:
 
 More maps: a. Candle map (spooky cabin?) b. Spaceship map (UFO?) c. Dollhouse map More monsters: Monster design context More survivor models Larger/different player counts: Select a number before making the lobby, differing amounts of voting options Steam upload
